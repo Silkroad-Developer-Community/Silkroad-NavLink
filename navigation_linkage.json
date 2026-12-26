@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
+  "version": "0.3",
   "date": "2026-06-20",
   "copyright": "Developed at Silkroad Developer Community",
   "license": "AGPLv3",
@@ -17,6 +17,10 @@
     "0.2.1": {
       "description": "Gzipped releases",
       "date": "2026-06-20"
+    },
+    "0.3": {
+      "description": "Improve some areas, add all teleports, clones later",
+      "date": "2026-12-26"
     }
   },
   "nodes": {
