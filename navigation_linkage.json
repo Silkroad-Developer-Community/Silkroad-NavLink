@@ -1,5 +1,5 @@
 {
-  "version": "0.4",
+  "version": "0.4.1",
   "date": "2026-12-29",
   "copyright": "Developed at Silkroad Developer Community",
   "license": "AGPLv3",
@@ -24,6 +24,10 @@
     },
     "0.4": {
       "description": "Fix gates and enhance some areas, remove walk nodes on gates and re-anchor teleport links to nearby walkable nodes.",
+      "date": "2026-12-29"
+    },
+    "0.4.1": {
+      "description": "Fix a missing edge in Roc mt.",
       "date": "2026-12-29"
     }
   },
@@ -68957,6 +68961,16 @@
     "-5223_2495_26985__-5184_2493_26732": {
       "from": "-5223_2495_26985",
       "to": "-5184_2493_26732",
+      "type": "walk"
+    },
+    "-5483_656_24426__-5455_655_24426": {
+      "from": "-5483_656_24426",
+      "to": "-5455_655_24426",
+      "type": "walk"
+    },
+    "-5475_627_24426__-5483_656_24426": {
+      "from": "-5475_627_24426",
+      "to": "-5483_656_24426",
       "type": "walk"
     }
   }
